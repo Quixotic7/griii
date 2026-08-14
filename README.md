@@ -4,6 +4,8 @@
 
 Inspired by Mutable Instruments Grid's module as well as my implementation of Grids for the OMX-27 comes griii, a version of grids that runs on iii so you can use this as a standalone USB sequencer. 
 
+Claude Code was used during development.
+
 griii features four tracks of generative drum patterns for the [monome arc (2025 edition)](https://monome.org/docs/arc/) running **iii**, the four tracks can be sequenced using the grids drum maps or as euclidean engine. 
 
 Pattern data and concept come from [Mutable Instruments Grids](https://github.com/pichenettes/eurorack) by Émilie Gillet, GPLv3.
