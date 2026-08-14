@@ -1,25 +1,23 @@
 # griii
 
-**A topographic drum sequencer for monome arc.**
+**A topographic drum sequencer for monome arc iii**
 
-Four tracks of generative drum patterns for the [monome arc (2025 edition)](https://monome.org/docs/arc/) running **iii**, built on the drum map from Mutable Instruments **Grids**. The arc runs the whole instrument standalone — plug it into anything that speaks USB MIDI, turn knobs, and it plays. A global switch swaps the Grids engine for a Euclidean engine.
+Inspired by Mutable Instruments Grid's module as well as my implementation of Grids for the OMX-27 comes griii, a version of grids that runs on iii so you can use this as a standalone USB sequencer. 
 
-Pattern data and the topographic concept come from [Mutable Instruments Grids](https://github.com/pichenettes/eurorack) by Émilie Gillet, GPLv3. This script is likewise GPLv3.
+griii features four tracks of generative drum patterns for the [monome arc (2025 edition)](https://monome.org/docs/arc/) running **iii**, the four tracks can be sequenced using the grids drum maps or as euclidean engine. 
+
+Pattern data and concept come from [Mutable Instruments Grids](https://github.com/pichenettes/eurorack) by Émilie Gillet, GPLv3.
 
 ---
 
 ## Requirements
 
-- monome arc, 2025 edition, running the **iii** platform
+- monome arc, 2025 edition with **iii**
 - something to receive USB MIDI: a computer, or a USB MIDI host box connected to a drum machine / sampler / synth
 
 ## Install
 
-1. Open `griii.lua` in the iii editor (see [monome's iii docs](https://monome.org/docs/iii/)) with the arc connected.
-2. Run it. You should see a brief comet sweep across the rings, then the pattern view.
-3. To make it the boot script, save it to the device as `init.lua` so it starts whenever the arc gets power.
-
-**Recovery:** if a boot script ever misbehaves, hold the arc's key while the device restarts to skip `init.lua`.
+Upload `griii.lua` using [[diii](https://monome.org/diii/)](https://monome.org/diii/)
 
 ## Quick start
 
